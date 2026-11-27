@@ -11,7 +11,7 @@ I am a Postdoctoral Fellow in the Department of Computer Science and Engineering
 
 Before joining IIT Kharagpur, I completed my Ph.D. degree in Computer Science and Engineering at the National Institute of Technology (NIT) Rourkela under the supervision of Prof. Ashok Kumar Turuk in 2025. My doctoral research focused on the *Design of False Data Injection Attacks and their Detection and Mitigation in a Cyber-Physical System*. 
 
-Before my Ph.D., I received my M.Tech. degree with a specialization in Information Security from NIT Rourkela in 2019, where I worked on data confidentiality in cloud storage environment. 
+Before my Ph.D., I received my M.Tech. degree with a specialization in Information Security from NIT Rourkela in 2019, where my research focused on ensuring data confidentiality in cloud storage environments using homomorphic encryption. 
 
 ## Research Interests
 My primary research lies at the intersection of cyber-physical systems and security. My focus areas include:
@@ -32,7 +32,8 @@ My primary research lies at the intersection of cyber-physical systems and secur
 
 * **Bachelor of Technology (B.Tech)** (2012 - 2016)  
   *Dept. of Computer Science and Engineering*  
-  *Vikash Institute of Technology, Bargarh (Affiliated to BPUT, Rourkela)*  
+  *Vikash Institute of Technology, Bargarh*
+  *(Affiliated to Biju Patnaik University of Technology, Rourkela)* 
   **CGPA:** 8.59/10
 
 ## Contact
