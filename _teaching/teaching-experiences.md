@@ -21,3 +21,8 @@ author_profile: true
   * Software Engineering (CS20202)
   * Software Engineering Lab (CS29202)
     * Taught the C++ tutorial sessions
+
+**Instructor:**
+
+* **Autumn 2026**
+  * Programming and Data Structures Lab (CS19001)
