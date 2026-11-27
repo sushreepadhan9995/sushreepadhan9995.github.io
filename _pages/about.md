@@ -32,9 +32,9 @@ My primary research lies at the intersection of cyber-physical systems and secur
 
 * **Bachelor of Technology (B.Tech)** (2012 - 2016)  
   *Dept. of Computer Science and Engineering*  
-  *Vikash Institute of Technology, Bargarh*
-  *(Affiliated to Biju Patnaik University of Technology, Rourkela)* 
-  **CGPA:** 8.59/10
+  *Vikash Institute of Technology, Bargarh*  
+  *(Affiliated to Biju Patnaik University of Technology, Rourkela)*  
+  **CGPA:** 8.59/10 
 
 ## Contact
 Please feel free to reach out for research inquiries, collaborations, or general discussions.
